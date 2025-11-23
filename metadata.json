@@ -1,0 +1,8 @@
+{
+  "name": "Google Autochat",
+  "description": "A live, interactive robot assistant that answers questions about the Secure Credential Transfer protocol document.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
